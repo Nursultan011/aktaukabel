@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АктауЭнергоКабель — Кабельно-проводниковая продукция в Актау</title>
+  <meta name="description" content="ТОО «АктауЭнергоКабель» — филиал АО «Казэнергокабель» в г. Актау. Поставка кабельной, проводниковой и электросветотехнической продукции." />
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light');
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            },
+            accent: {
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.6s ease-out forwards',
+            'fade-in': 'fadeIn 0.8s ease-out forwards',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    .hero-bg {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #1e40af 100%);
+    }
+    .glass {
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #60a5fa, #f97316);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .cable-line {
+      background: linear-gradient(90deg, transparent, #3b82f6, #f97316, transparent);
+      height: 2px;
+    }
+    .stat-card {
+      background: linear-gradient(135deg, rgba(30,58,138,0.8), rgba(30,64,175,0.6));
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(96,165,250,0.3);
+    }
+    .product-badge {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    }
+    .section-divider {
+      background: linear-gradient(90deg, transparent, #3b82f6 20%, #3b82f6 80%, transparent);
+      height: 1px;
+    }
+    .nav-blur {
+      backdrop-filter: blur(20px);
+      background: rgba(15,23,42,0.85);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .cta-gradient {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 50%, #f97316 150%);
+    }
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .chevron { transform: rotate(180deg); }
+    .chevron { transition: transform 0.3s; }
+    .scroll-reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .scroll-reveal.visible { opacity: 1; transform: none; }
+
+    /* ═══ LIGHT THEME ═══
+       Nav, hero, CTA band and footer keep their bold dark styling in both
+       themes; only the plain content sections (marked .theme-surface) flip. */
+    html.light body { background-color: #f8fafc; color: #1e293b; }
+    html.light #theme-icon-sun { display: block; }
+    html.light #theme-icon-moon { display: none; }
+    #theme-icon-sun { display: none; }
+    #theme-icon-moon { display: block; }
+
+    html.light section.theme-surface.bg-slate-950 { background-color: #f8fafc; }
+    html.light section.theme-surface.bg-slate-900 { background-color: #ffffff; }
+
+    html.light .theme-surface .bg-slate-900 { background-color: #ffffff; }
+    html.light .theme-surface .bg-slate-800\/60 { background-color: #f1f5f9; }
+    html.light .theme-surface .bg-slate-800 { background-color: #f1f5f9; }
+
+    html.light .theme-surface .border-slate-800 { border-color: #e2e8f0; }
+    html.light .theme-surface .border-slate-700 { border-color: #e2e8f0; }
+    html.light .theme-surface .border-slate-700\/50 { border-color: rgba(203,213,225,0.7); }
+
+    html.light .theme-surface h2.text-white,
+    html.light .theme-surface h3.text-white,
+    html.light .theme-surface h4.text-white,
+    html.light .theme-surface input.text-white,
+    html.light .theme-surface textarea.text-white { color: #0f172a; }
+
+    html.light .theme-surface .text-slate-300 { color: #334155; }
+    html.light .theme-surface .text-slate-400 { color: #475569; }
+    html.light .theme-surface .text-slate-500 { color: #64748b; }
+    html.light .theme-surface .text-slate-600 { color: #475569; }
+    html.light .theme-surface .placeholder-slate-500::placeholder { color: #94a3b8; }
+
+    html.light .theme-surface .card-hover:hover { box-shadow: 0 20px 40px rgba(37, 99, 235, 0.12); }
+    html.light .theme-surface .section-divider { background: linear-gradient(90deg, transparent, #3b82f6 20%, #3b82f6 80%, transparent); }
+
+    /* This one card keeps its bold gradient look regardless of theme */
+    html.light .theme-fixed-dark h3.text-white { color: #ffffff; }
+    html.light .theme-fixed-dark p.text-slate-400 { color: #94a3b8; }
+  </style>
+</head>
+<body class="font-sans bg-slate-950 text-slate-100 antialiased">
+
+<!-- ═══════════════════════════════════════════ NAVIGATION ═══ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 nav-blur transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl overflow-hidden shadow-lg flex-shrink-0">
+          <img src="img/instagram/avatar.jpg" alt="АктауЭнергоКабель" class="w-full h-full object-cover"/>
+        </div>
+        <div class="leading-tight">
+          <div class="text-white font-bold text-sm tracking-wide">АктауЭнергоКабель</div>
+          <div class="text-brand-400 text-xs font-medium">филиал АО «Казэнергокабель»</div>
+        </div>
+      </a>
+      <!-- Desktop nav -->
+      <div class="hidden md:flex items-center gap-1">
+        <a href="#catalog" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">Каталог</a>
+        <a href="#techspecs" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">Тех. описания</a>
+        <a href="#advantages" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">О компании</a>
+        <!-- <a href="#services" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">Услуги</a> -->
+        <a href="#pricelists" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">Прайс-листы</a>
+        <a href="#contacts" class="px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">Контакты</a>
+      </div>
+      <!-- CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:+73422609335" class="flex items-center gap-2 text-sm font-medium text-brand-300 hover:text-brand-200 transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          60-93-35
+        </a>
+        <a href="#contacts" class="px-5 py-2 bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-brand-900/50">
+          Оставить заявку
+        </a>
+      </div>
+      <!-- Theme toggle -->
+      <!-- <button id="theme-toggle" class="p-2 rounded-lg text-slate-300 hover:bg-white/10 transition-all" title="Переключить тему" aria-label="Переключить тему">
+        <svg id="theme-icon-sun" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-13.66l-.71.71M4.05 19.95l-.71.71m0-16.02l.71.71M19.95 19.95l-.71-.71M22 12h-1M3 12H2m15-0a5 5 0 11-10 0 5 5 0 0110 0z"/>
+        </svg>
+        <svg id="theme-icon-moon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+        </svg>
+      </button> -->
+      <!-- Mobile toggle -->
+      <button id="menu-toggle" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-white/10 transition-all">
+        <svg id="icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden md:hidden border-t border-white/10">
+    <div class="px-4 py-3 space-y-1">
+      <a href="#catalog" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">Каталог</a>
+      <a href="#techspecs" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">Тех. описания</a>
+      <a href="#advantages" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">О компании</a>
+      <a href="#services" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">Услуги</a>
+      <a href="#pricelists" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">Прайс-листы</a>
+      <a href="#contacts" class="block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all mobile-link">Контакты</a>
+      <div class="pt-2 border-t border-white/10">
+        <a href="#contacts" class="block px-4 py-2.5 bg-brand-600 text-white text-sm font-semibold rounded-xl text-center mobile-link">Оставить заявку</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════ HERO ═══ -->
+<section id="home" class="relative min-h-screen hero-bg overflow-hidden flex items-center">
+  <!-- Background pattern -->
+  <div class="absolute inset-0 opacity-5">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+          <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#grid)"/>
+    </svg>
+  </div>
+  <!-- Glow blobs -->
+  <div class="absolute top-1/4 right-1/4 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-1/4 left-1/4 w-64 h-64 bg-accent-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 pt-40">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Left content -->
+      <div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-900/60 border border-brand-700/50 text-brand-300 text-sm font-medium mb-6">
+          <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+          Актау, Казахстан · Работаем с 2013 года
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-6">
+          Кабельная продукция<br/>
+          <span class="gradient-text">для вашего бизнеса</span>
+        </h1>
+        <p class="text-slate-400 text-lg leading-relaxed mb-8 max-w-xl">
+          ТОО «АктауЭнергоКабель» — официальный филиал АО «Казэнергокабель». Полный спектр кабельно-проводниковой и электросветотехнической продукции в Актау и регионе.
+        </p>
+        <div class="flex flex-wrap gap-4 mb-10">
+          <a href="#catalog" class="px-8 py-3.5 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-2xl transition-all shadow-2xl shadow-brand-900/60 hover:shadow-brand-700/40 hover:-translate-y-0.5">
+            Смотреть каталог
+          </a>
+          <a href="#contacts" class="px-8 py-3.5 glass text-white font-bold rounded-2xl hover:bg-white/10 transition-all">
+            Получить прайс
+          </a>
+        </div>
+        <!-- Phones -->
+        <div class="flex flex-wrap gap-6">
+          <a href="tel:609335" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 rounded-xl bg-brand-700/50 flex items-center justify-center group-hover:bg-brand-600/50 transition-all">
+              <svg class="w-5 h-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="text-white font-semibold text-sm">60-93-35</div>
+              <div class="text-slate-500 text-xs">Отдел продаж</div>
+            </div>
+          </a>
+          <a href="tel:609336" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 rounded-xl bg-brand-700/50 flex items-center justify-center group-hover:bg-brand-600/50 transition-all">
+              <svg class="w-5 h-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="text-white font-semibold text-sm">60-93-36</div>
+              <div class="text-slate-500 text-xs">Доп. номер</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <!-- Right stats -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="stat-card rounded-2xl p-6 scroll-reveal">
+          <div class="text-4xl font-black gradient-text mb-2">500+</div>
+          <div class="text-slate-300 text-sm font-medium">позиций в каталоге</div>
+          <div class="text-slate-500 text-xs mt-1">кабели, провода, аксессуары</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 scroll-reveal" style="transition-delay:0.1s">
+          <div class="text-4xl font-black gradient-text mb-2">10+</div>
+          <div class="text-slate-300 text-sm font-medium">лет на рынке</div>
+          <div class="text-slate-500 text-xs mt-1">надёжный поставщик</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 scroll-reveal" style="transition-delay:0.2s">
+          <div class="text-4xl font-black gradient-text mb-2">100%</div>
+          <div class="text-slate-300 text-sm font-medium">оригинальная продукция</div>
+          <div class="text-slate-500 text-xs mt-1">от производителя</div>
+        </div>
+        <div class="stat-card rounded-2xl p-6 scroll-reveal" style="transition-delay:0.3s">
+          <div class="text-4xl font-black gradient-text mb-2">24/7</div>
+          <div class="text-slate-300 text-sm font-medium">приём заявок</div>
+          <div class="text-slate-500 text-xs mt-1">WhatsApp</div>
+        </div>
+
+        <!-- Cable visual card -->
+        <div class="col-span-2 stat-card rounded-2xl p-5 scroll-reveal" style="transition-delay:0.4s">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-slate-300 text-sm font-medium">Актуальные прайсы</span>
+            <span class="px-2.5 py-1 bg-green-500/20 text-green-400 text-xs font-bold rounded-full border border-green-500/30">06.06.2026</span>
+          </div>
+          <div class="cable-line rounded-full mb-3"></div>
+          <div class="flex items-center gap-3 mb-3">
+            <svg class="w-8 h-8 text-brand-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            <div>
+              <div class="text-white text-sm font-semibold">Прайс на кабели (XLS)</div>
+              <div class="text-slate-400 text-xs">Все марки кабелей и проводов</div>
+            </div>
+            <a href="files/prays_na_kabelya_060626_g_—_(1)__c69be076df12956e71edf7c99bd32176.xls" download class="ml-auto px-4 py-2 bg-brand-600/60 hover:bg-brand-600 text-brand-200 hover:text-white text-xs font-semibold rounded-xl transition-all border border-brand-600/40">
+              Скачать
+            </a>
+          </div>
+          <div class="flex items-center gap-3">
+            <svg class="w-8 h-8 text-accent-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            <div>
+              <div class="text-white text-sm font-semibold">Общий прайс (XLSX)</div>
+              <div class="text-slate-400 text-xs">Вся продукция</div>
+            </div>
+            <a href="files/obschiy_prays__01b5a925960a7b6557896b9aa3aa5046.xlsx" download class="ml-auto px-4 py-2 bg-accent-600/60 hover:bg-accent-600 text-orange-200 hover:text-white text-xs font-semibold rounded-xl transition-all border border-accent-600/40">
+              Скачать
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom wave -->
+  <div class="absolute bottom-0 left-0 right-0">
+    <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full h-12">
+      <path d="M0 60L1440 60L1440 20C1200 60 960 0 720 20C480 40 240 0 0 20Z" fill="#020617"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ TRUST BAR ═══ -->
+<section class="theme-surface bg-slate-950 py-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-center justify-center gap-8 lg:gap-16">
+      <div class="flex items-center gap-3 text-slate-400">
+        <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+        </svg>
+        <span class="text-sm font-medium">Сертифицированная продукция</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-400">
+        <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <span class="text-sm font-medium">Консультации специалистов</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-400">
+        <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+        </svg>
+        <span class="text-sm font-medium">Поставки по всему Казахстану</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-400">
+        <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <span class="text-sm font-medium">Быстрое оформление заявок</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-400">
+        <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+        </svg>
+        <span class="text-sm font-medium">Работа с юрлицами и физлицами</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ CATALOG ═══ -->
+<section id="catalog" class="theme-surface py-24 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section header -->
+    <div class="text-center mb-16 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Ассортимент
+      </div>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-4">
+        Каталог продукции
+      </h2>
+      <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+        Полный спектр кабельно-проводниковой продукции: от силовых кабелей до монтажного провода и аксессуаров
+      </p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <!-- Category grid -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal">
+        <div class="h-2 bg-gradient-to-r from-blue-600 to-blue-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-blue-900/40 text-blue-400 text-xs font-bold rounded-full border border-blue-800/50">Алюминий</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель алюминиевый силовой</h3>
+          <p class="text-slate-400 text-sm mb-4">Виниловая изоляция. Марки АВВГ, АВВГ-П, АВВГ-Пнг(А), АсВВГ, АсППВ</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">АВВГ:</span> 3×25+1×16, 3×50+1×35, 3×120+1×70, 3×185+1×120, 3×240+1×120, 4×2,5, 4×16, 5×4, 5×10<br/>
+                <span class="text-slate-300 font-semibold">АВВГ-П:</span> 2×2,5, 2×6, 2×16, 3×6<br/>
+                <span class="text-slate-300 font-semibold">АВВГ-Пнг(А):</span> 2×2,5, 3×2,5<br/>
+                <span class="text-slate-300 font-semibold">АсВВГ:</span> 2×6 · <span class="text-slate-300 font-semibold">АсППВ:</span> 2×2,5
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.05s">
+        <div class="h-2 bg-gradient-to-r from-indigo-600 to-indigo-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-indigo-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-indigo-900/40 text-indigo-400 text-xs font-bold rounded-full border border-indigo-800/50">Бронь</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель алюминиевый бронированный</h3>
+          <p class="text-slate-400 text-sm mb-4">Повышенная механическая защита. Марка АВБбШв</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">АВБбШв:</span> 3×6+1×4, 3×16+1×10, 3×35+1×16, 3×50+1×35, 3×95+1×50, 3×120+1×70, 3×185+1×95, 3×240+1×120, 4×2,5, 4×10, 4×16, 4×35, 4×50, 4×95
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.1s">
+        <div class="h-2 bg-gradient-to-r from-orange-600 to-orange-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-orange-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-orange-900/40 text-orange-400 text-xs font-bold rounded-full border border-orange-800/50">Медь</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель медный силовой</h3>
+          <p class="text-slate-400 text-sm mb-4">Виниловая изоляция. ВВГ, ВВГ-П, ВВГнг, ВВГнг-П, ВВГнг(А)-LS, ВПП</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">ВВГ:</span> 3×4+1×2,5, 3×10+1×6, 3×25+1×10, 3×25+1×16, 3×35+1×16/25, 3×50+1×35, 3×95+1×50, 3×150+1×70, 4×4, 5×1,5, 5×4, 5×10<br/>
+                <span class="text-slate-300 font-semibold">ВВГнг(А)-LS:</span> 2×2,5, 2×4, 3×2,5, 3×6, 4×2,5, 5×2,5, 5×6, 5×10<br/>
+                <span class="text-slate-300 font-semibold">ВПП:</span> 2,5-380В, 6-380В, 10-0,660кВ
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.15s">
+        <div class="h-2 bg-gradient-to-r from-red-600 to-red-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-red-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-red-900/40 text-red-400 text-xs font-bold rounded-full border border-red-800/50">Бронь</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель медный бронированный</h3>
+          <p class="text-slate-400 text-sm mb-4">ВБбШв, ВБбШнг, ПвКбШнг — для прокладки в земле и агрессивных средах</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">ВБбШв:</span> 3×25+1×16, 3×50+1×25, 3×70+1×35, 4×1,5, 4×35, 4×120, 4×150, 5×4, 5×16, 5×25<br/>
+                <span class="text-slate-300 font-semibold">ПвКбШнг:</span> 4×2,5
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.2s">
+        <div class="h-2 bg-gradient-to-r from-green-600 to-green-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-green-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-green-900/40 text-green-400 text-xs font-bold rounded-full border border-green-800/50">Контроль</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель контрольный</h3>
+          <p class="text-slate-400 text-sm mb-4">КВВГЭ, КВБбШв, КВБбШнг, КВБбШнгLS — экранированный, негорючий, бронированный</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">КВВГЭ:</span> 4×1,5, 4×2,5, 5×1,5, 10×1,5, 19×1,5<br/>
+                <span class="text-slate-300 font-semibold">КВБбШв:</span> 14×1,5, 14×2,5, 19×1,5, 37×1,5<br/>
+                <span class="text-slate-300 font-semibold">КВБбШнгLS:</span> 7×1,5, 16×1,5, 32×0,75<br/>
+                <span class="text-slate-300 font-semibold">ПвКбШнгFR(LS):</span> 2×1,5, 2×2,5, 3×16, 3×35, 3×95, 4×95
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.25s">
+        <div class="h-2 bg-gradient-to-r from-yellow-600 to-yellow-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-yellow-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-yellow-900/40 text-yellow-400 text-xs font-bold rounded-full border border-yellow-800/50">Гибкий</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель гибкий в резиновой изоляции</h3>
+          <p class="text-slate-400 text-sm mb-4">КГ, КГТП, РПШ, РКГМ — для подвижных механизмов и сложных условий</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">КГ:</span> 2×1,5, 3×1,5, 3×6, 3×16+1×10, 3×25+1×16, 3×35+1×16, 3×50+1×16/25, 4×2,5, 5×4, 5×10, 5×50<br/>
+                <span class="text-slate-300 font-semibold">КГТП:</span> 1×35/50-380В, 2×1,5-660В, 3×2,5-660В, 3×16+1×10-380В, 5×6-660В и др.<br/>
+                <span class="text-slate-300 font-semibold">РКГМ:</span> 2,5; 6 (жаростойкий)
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.3s">
+        <div class="h-2 bg-gradient-to-r from-purple-600 to-purple-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-purple-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-purple-900/40 text-purple-400 text-xs font-bold rounded-full border border-purple-800/50">Монтаж</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Провода монтажные и установочные</h3>
+          <p class="text-slate-400 text-sm mb-4">Медные и алюминиевые. ПВ-3, ПВС, ППВ, ПУНП, ПУГВ, NYM, ШВВП, ПНСВ</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">ПВ-3:</span> 0,75; 1; 1,5; 2,5; 4; 6; 35; 50; 70 (жёлто-зел.)<br/>
+                <span class="text-slate-300 font-semibold">ПВС:</span> 2×0,75, 2×2,5, 2×4, 3×2,5, 4×1,5, 4×2,5, 4×6, 5×1,5, 5×2,5<br/>
+                <span class="text-slate-300 font-semibold">ПНСВ:</span> 1×1,2 (нагревательный для бетона) · <span class="text-slate-300 font-semibold">NYM:</span> 2×2,5
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.35s">
+        <div class="h-2 bg-gradient-to-r from-cyan-600 to-cyan-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-cyan-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-cyan-900/40 text-cyan-400 text-xs font-bold rounded-full border border-cyan-800/50">Связь</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Кабель телефонный и телевизионный</h3>
+          <p class="text-slate-400 text-sm mb-4">Коаксиальный RG-6, витая пара F/UTP и U/UTP Cat.5e / Cat.6e</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">RG-6</span> — коаксиальный ТВ<br/>
+                <span class="text-slate-300 font-semibold">F/UTP 4×2×0,52 Cat.5e</span> — наружный, чёрный<br/>
+                <span class="text-slate-300 font-semibold">U/UTP 4×2×0,52 Cat.6e</span> — внутренний<br/>
+                <span class="text-slate-300 font-semibold">F/UTP 4×2×0,52 Cat.6e</span>
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.4s">
+        <div class="h-2 bg-gradient-to-r from-teal-600 to-teal-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-teal-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-teal-900/40 text-teal-400 text-xs font-bold rounded-full border border-teal-800/50">Аксессуары</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Наконечники и гильзы</h3>
+          <p class="text-slate-400 text-sm mb-4">Медные ТМ/ТМЛ, алюминиевые ТА, медно-алюминиевые АММН/DTL, гильзы ГМ/ГА/ГМЛ</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">ТМЛ:</span> 2,5; 4; 6; 10; 16; 25; 50 мм²<br/>
+                <span class="text-slate-300 font-semibold">ТА:</span> 10; 35; 70; 95; 120; 150; 240 мм²<br/>
+                <span class="text-slate-300 font-semibold">DTL (IEK):</span> 10; 16; 25; 35; 70 мм²<br/>
+                <span class="text-slate-300 font-semibold">ГМ/ГА/ГМЛ:</span> 4–185 мм²
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 10 — Overhead wire -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.45s">
+        <div class="h-2 bg-gradient-to-r from-sky-600 to-sky-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-sky-900/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 bg-sky-900/40 text-sky-400 text-xs font-bold rounded-full border border-sky-800/50">ВЛ</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Провода воздушных линий</h3>
+          <p class="text-slate-400 text-sm mb-4">Неизолированный АС и самонесущий изолированный СИП-4 для ВЛ</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать типоразмеры</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">АС:</span> 50/8, 95/16 — голый алюминиевый со стальным сердечником<br/>
+                <span class="text-slate-300 font-semibold">СИП-4:</span> 2×16 — самонесущий изолированный
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- 11 — Custom order CTA -->
+      <div class="theme-fixed-dark bg-gradient-to-br from-brand-900/60 to-slate-900 border border-brand-800/40 rounded-2xl overflow-hidden card-hover scroll-reveal flex flex-col" style="transition-delay:0.5s">
+        <div class="h-2 bg-gradient-to-r from-brand-500 to-accent-500"></div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-800/60 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+              </svg>
+            </div>
+            <h3 class="text-white font-bold text-lg mb-2">Изготовление по ТУ заказчика</h3>
+            <p class="text-slate-400 text-sm">Кабель и провод могут быть изготовлены в соответствии с техническими условиями заказчика. Заказная позиция любого сечения и длины.</p>
+          </div>
+          <a href="#contacts" class="mt-6 inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold rounded-xl transition-all">
+            Оформить заявку
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ TECH SPECS ═══ -->
+<section id="techspecs" class="theme-surface py-24 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Технические данные
+      </div>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-4">
+        Технические описания марок
+      </h2>
+      <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+        Расшифровка, конструкция и условия эксплуатации для основных марок кабеля и провода
+      </p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-6">
+
+      <!-- АВБШв -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal">
+        <div class="h-2 bg-gradient-to-r from-blue-600 to-blue-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">АВБШв</h3>
+            <span class="px-2.5 py-1 bg-blue-900/40 text-blue-400 text-xs font-bold rounded-full border border-blue-800/50">0,66/1 кВ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Силовой бронированный лентами кабель с алюминиевой жилой, изоляцией и защитным шлангом из ПВХ.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Расшифровка:</span> А — алюминиевая жила; В — изоляция из ПВХ пластиката; Б — броня из двух стальных лент; Шв — выпрессованный защитный шланг из ПВХ пластиката.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Жилы:</span> 1, 2, 3, 3+1, 4 и 5 шт., 1 или 2 класса; одножильная 2,5–625 мм², многожильная 2,5–240 мм².
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Применение:</span> земля (траншеи любой коррозионной активности), воздух, сухие и сырые помещения, тоннели, каналы, пожароопасные и взрывоопасные зоны класса B-Iб, B-Iг, В-II, В-IIа; наклонные и горизонтальные трассы. Высота до 4300 м над уровнем моря.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Прочее:</span> не распространяет горение при одиночной прокладке (МЭК 60332-1); нагрев жил в аварийном режиме до +80°C, не более 8 ч/сутки и 1000 ч за срок службы.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- АВВГ -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.05s">
+        <div class="h-2 bg-gradient-to-r from-indigo-600 to-indigo-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">АВВГ</h3>
+            <span class="px-2.5 py-1 bg-indigo-900/40 text-indigo-400 text-xs font-bold rounded-full border border-indigo-800/50">0,66 / 1 кВ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Силовой кабель с алюминиевой жилой, ПВХ изоляцией и оболочкой, без брони и заполнителя.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> жила — мягкая алюминиевая проволока (многопроволочная от 25 мм²); изоляция и оболочка — светотермостойкий ПВХ пластикат; сердечник из 1–5 жил.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Прокладка:</span> кабельная канализация, тоннели, помещения, по стенам зданий, на открытом воздухе при t ≥ −15°C. В земле прокладка не рекомендуется. Радиус изгиба ≥10D (одножильный) / ≥7,5D (многожильный).
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Температуры:</span> рабочая −50…+50°C; длительно допустимая на жилах 70°C; аварийный режим 80°C (≤8 ч/сутки, ≤1000 ч за срок службы).
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Сопротивление изоляции, МОм/км (20°C):</span> до 1,5 мм² — 12; 2,5–4,0 мм² — 10; 6,0 мм² — 9; 10–240 мм² — 7. Макс. рабочее напряжение сети: 0,66 кВ → 0,72 кВ; 1 кВ → 1,2 кВ.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- АС -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.1s">
+        <div class="h-2 bg-gradient-to-r from-sky-600 to-sky-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">АС</h3>
+            <span class="px-2.5 py-1 bg-sky-900/40 text-sky-400 text-xs font-bold rounded-full border border-sky-800/50">ВЛ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Неизолированный провод: алюминиевая многопроволочная жила со стальным сердечником.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> жила — твёрдые алюминиевые проволоки, скрученные вокруг сердечника из стальных оцинкованных проволок.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Назначение:</span> передача электроэнергии по воздушным линиям на опорах ЛЭП, районы с умеренным и холодным климатом.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Эксплуатация:</span> рабочая температура −60…+40°C; длительно допустимый нагрев жил ≤90°C; срок службы не менее 45 лет.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Электрические:</span> уд. сопротивление проволок при 20°C ≤ 0,0283 Ом·мм²/м; ТКС 0,00403 на 1°C; временное сопротивление разрыву 160–195 МПа.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ВБШв -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.15s">
+        <div class="h-2 bg-gradient-to-r from-red-600 to-red-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">ВБШв</h3>
+            <span class="px-2.5 py-1 bg-red-900/40 text-red-400 text-xs font-bold rounded-full border border-red-800/50">0,66/1 кВ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Силовой бронированный лентами кабель с медной жилой, изоляцией и защитным шлангом из ПВХ.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Расшифровка:</span> В — изоляция из ПВХ пластиката; Б — броня из стальных оцинкованных лент; Шв — выпрессованный защитный ПВХ шланг. Номинальная частота 50 Гц.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Изгиб:</span> ≥10D (одножильный) / ≥7,5D (многожильный). Температура эксплуатации −50…+50°C; влажность до 98% при +35°C; минимальная температура прокладки без подогрева −15°C.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Применение:</span> без ограничения перепада высот, включая вертикальные участки; сети с заземлённой/изолированной нейтралью (однофазное КЗ на землю ≤8 ч, ≤125 ч/год); открытые кабельные сооружения (эстакады, галереи); при опасности механических повреждений.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ВВГнг(А) -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.2s">
+        <div class="h-2 bg-gradient-to-r from-orange-600 to-orange-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">ВВГнг(А)</h3>
+            <span class="px-2.5 py-1 bg-orange-900/40 text-orange-400 text-xs font-bold rounded-full border border-orange-800/50">0,66 / 1 кВ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Силовой кабель с медной жилой пониженной пожароопасности, без защитных покровов.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Расшифровка:</span> В — изоляция жил из ПВХ пластиката пониженной пожароопасности; В — оболочка из того же материала; Г — отсутствие защитных покровов; нг(А) — не распространяет горение при групповой прокладке по категории А.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Прокладка:</span> кабельная канализация, тоннели, помещения, по стенам, открытый воздух при t ≥ −15°C; в земле не рекомендуется. Радиус изгиба ≥10D / ≥7,5D. Рабочая температура −50…+50°C; длительно допустимая на жилах 70°C; авария 80°C (≤8 ч/сутки, ≤1000 ч); срок службы ≥30 лет.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Сопротивление изоляции, МОм/км (20°C):</span> до 1,5 мм² — 12; 2,5–4,0 мм² — 10; 6,0 мм² — 9; 10–240 мм² — 7. Макс. рабочее напряжение: 0,66 кВ → 0,72 кВ; 1 кВ → 1,2 кВ.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- КВВГ -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.25s">
+        <div class="h-2 bg-gradient-to-r from-green-600 to-green-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">КВВГ</h3>
+            <span class="px-2.5 py-1 bg-green-900/40 text-green-400 text-xs font-bold rounded-full border border-green-800/50">до 660 В</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Контрольный кабель с мягкой медной жилой в ПВХ изоляции для распределительных устройств.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> сердечник скручен из 4, 5, 7, 10, 14, 19, 27, 37, 52 или 61 изолированной жилы; поясная изоляция — спиральная лента из ПЭТФ плёнки; оболочка — шланг из светотермостойкого ПВХ.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Назначение:</span> неподвижное присоединение к приборам, аппаратам, сборкам зажимов распределительных устройств, напряжение до 660 В (до 100 Гц) или 1000 В постоянного тока.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Эксплуатация:</span> рабочая температура −40…+50°C; срок службы 20 лет (в земле) / 25 лет (в помещениях, каналах, тоннелях); температура прокладки не ниже 0°C; монтажные изгибы ≥4 диаметров по оболочке.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ПВ-1 -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.3s">
+        <div class="h-2 bg-gradient-to-r from-purple-600 to-purple-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">ПВ-1</h3>
+            <span class="px-2.5 py-1 bg-purple-900/40 text-purple-400 text-xs font-bold rounded-full border border-purple-800/50">до 450 / 750 В</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Установочный провод с однопроволочной медной жилой в ПВХ изоляции.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> жила однопроволочная из мягкой медной проволоки (от 16 мм² — многопроволочная 2 класса гибкости). Расцветка изоляции: белая, серая, жёлтая, оранжевая, красная, розовая, голубая, зелёная, коричневая, чёрная, фиолетовая, жёлто-зелёная.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Назначение:</span> силовые и осветительные сети, монтаж электрооборудования, до 450 В (сеть 450/750 В) с частотой до 400 Гц или 1000 В постоянного тока.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Эксплуатация:</span> температура прокладки ≥−15°C, радиус изгиба ≥10D; окружающая среда до −50°C, влажность до 100% при +35°C; длительно допустимая температура жил ≤70°C; срок службы ≥15 лет.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Электрические:</span> уд. сопротивление жилы при 20°C ≤0,01724 Ом·мм²/м; сопротивление изоляции ≥1000 кОм/км (приёмка), ≥10 кОм/км (эксплуатация).
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ПВ-3 -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.35s">
+        <div class="h-2 bg-gradient-to-r from-yellow-600 to-yellow-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">ПВ-3</h3>
+            <span class="px-2.5 py-1 bg-yellow-900/40 text-yellow-400 text-xs font-bold rounded-full border border-yellow-800/50">до 450 / 750 В</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Установочный провод повышенной гибкости — медная жила 3 класса гибкости.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> жила одиночная или две-три параллельно уложенные медные многопроволочные жилы 3 класса гибкости; изоляция — ПВХ пластикат тех же расцветок, что и ПВ-1.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Назначение:</span> те же области, что у ПВ-1 — силовые и осветительные сети, монтаж электрооборудования, до 450 В (сеть 450/750 В), до 400 Гц или 1000 В постоянного тока.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Отличие от ПВ-1:</span> минимальный радиус изгиба ≥5D (за счёт большей гибкости жилы). Остальные условия эксплуатации и электрические характеристики идентичны ПВ-1.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- СИП-3 -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.4s">
+        <div class="h-2 bg-gradient-to-r from-teal-600 to-teal-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">СИП-3</h3>
+            <span class="px-2.5 py-1 bg-teal-900/40 text-teal-400 text-xs font-bold rounded-full border border-teal-800/50">20 кВ</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Самонесущий изолированный провод для ВЛ и ответвлений к вводам в дома.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> алюминиевая многопроволочная уплотнённая жила со стальным сердечником; изоляция — силаносшиваемая композиция на основе сополимера полиэтилена с винилацетатом.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Эксплуатация:</span> рабочая температура −50…+50°C; температура прокладки ≥−20°C; нагрев жил: 90°C (норм. режим), 130°C (перегрузка до 8 ч/сутки), 250°C (КЗ до 5 с).
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">По сечениям (35/50/70/95/120/150 мм²):</span> разрывная прочность 10,3 / 14,2 / 20,6 / 27,9 / 35,2 / 43,4 кН; сопротивление жил, Ом/км — 0,986 / 0,720 / 0,493 / 0,363 / 0,288 / 0,263; допустимый ток, А — 200 / 245 / 310 / 370 / 430 / 485.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- UTP cat5e -->
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl overflow-hidden card-hover scroll-reveal" style="transition-delay:0.45s">
+        <div class="h-2 bg-gradient-to-r from-cyan-600 to-cyan-400"></div>
+        <div class="p-6">
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="text-white font-bold text-lg">U/UTP Cat.5e</h3>
+            <span class="px-2.5 py-1 bg-cyan-900/40 text-cyan-400 text-xs font-bold rounded-full border border-cyan-800/50">ГОСТ Р 54429-2011</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-4">Неэкранированный сетевой кабель 4×2×0,52 (AWG 24) для локальных сетей.</p>
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer text-brand-400 text-sm font-medium hover:text-brand-300 transition-colors">
+              <span>Показать техническое описание</span>
+              <svg class="chevron w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-700 space-y-2">
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Конструкция:</span> 4 пары медных монолитных проводников, слабо скрученных попарно; внутри — разрывная капроновая нить для разделки оболочки; изоляция — полиэтилен (при необходимости вспененный), наружная оболочка — ПВХ (или полиэтилен для внешней прокладки).
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Параметры:</span> скорость до 1000 Мбит/с, диапазон частот до 100 МГц; диаметр жилы 0,52 мм (24 AWG); диаметр проводника с изоляцией 0,92 ± 0,02 мм; внешний диаметр кабеля 5,8 ± 0,2 мм; толщина оболочки 0,6 мм.
+              </p>
+              <p class="text-slate-400 text-xs leading-relaxed">
+                <span class="text-slate-300 font-semibold">Механика и эксплуатация:</span> мин. радиус изгиба — 8 внешних диаметров; удлинение жилы ≥14%; растягивающее усилие 80 Н; температура прокладки −5…+50°C; рабочая температура −40…+60°C; вес 1 км — 32 кг.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ ADVANTAGES ═══ -->
+<section id="advantages" class="theme-surface py-24 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Left -->
+      <div class="scroll-reveal">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+          О компании
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mb-6">
+          Почему выбирают<br/>
+          <span class="gradient-text">АктауЭнергоКабель</span>
+        </h2>
+        <p class="text-slate-400 leading-relaxed mb-6">
+          Мы — официальный филиал АО «Казэнергокабель» в г. Актау. Прямые поставки от производителя гарантируют подлинность продукции, конкурентные цены и наличие всего ассортимента.
+        </p>
+        <p class="text-slate-400 leading-relaxed mb-8">
+          Комплектуем заявки на весь спектр кабельно-проводниковой и электросветотехнической продукции — от единичного провода до крупных промышленных поставок.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-4 py-2 bg-slate-800 text-slate-300 text-sm rounded-xl border border-slate-700">АО «Казэнергокабель»</span>
+          <span class="px-4 py-2 bg-slate-800 text-slate-300 text-sm rounded-xl border border-slate-700">Официальный филиал</span>
+          <span class="px-4 py-2 bg-slate-800 text-slate-300 text-sm rounded-xl border border-slate-700">г. Актау</span>
+          <span class="px-4 py-2 bg-slate-800 text-slate-300 text-sm rounded-xl border border-slate-700">ТОО</span>
+        </div>
+      </div>
+      <!-- Right -->
+      <div class="grid sm:grid-cols-2 gap-4">
+
+        <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-5 scroll-reveal">
+          <div class="w-10 h-10 rounded-xl bg-brand-900/60 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h4 class="text-white font-semibold mb-2">Гарантия качества</h4>
+          <p class="text-slate-400 text-sm">Вся продукция сертифицирована и соответствует ГОСТ. Только оригинальная продукция от АО «Казэнергокабель»</p>
+        </div>
+
+        <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-5 scroll-reveal" style="transition-delay:0.1s">
+          <div class="w-10 h-10 rounded-xl bg-orange-900/60 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h4 class="text-white font-semibold mb-2">Конкурентные цены</h4>
+          <p class="text-slate-400 text-sm">Прямые поставки от производителя исключают лишние наценки. Специальные условия для постоянных клиентов</p>
+        </div>
+
+        <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-5 scroll-reveal" style="transition-delay:0.2s">
+          <div class="w-10 h-10 rounded-xl bg-green-900/60 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+            </svg>
+          </div>
+          <h4 class="text-white font-semibold mb-2">Широкий ассортимент</h4>
+          <p class="text-slate-400 text-sm">Более 500 позиций в наличии. Комплектуем заявки любого объёма — от 1 метра до промышленных партий</p>
+        </div>
+
+        <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-5 scroll-reveal" style="transition-delay:0.3s">
+          <div class="w-10 h-10 rounded-xl bg-blue-900/60 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h4 class="text-white font-semibold mb-2">Профессиональная команда</h4>
+          <p class="text-slate-400 text-sm">Опытные менеджеры помогут подобрать продукцию под любую задачу. Консультации на русском и казахском</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SERVICES ═══ -->
+<section id="services" class="theme-surface py-24 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Услуги
+      </div>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-4">
+        Что мы предлагаем
+      </h2>
+      <p class="text-slate-400 text-lg max-w-xl mx-auto">
+        Полный цикл работы с заказчиком — от подбора до поставки
+      </p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="text-center p-6 bg-slate-900 border border-slate-800 rounded-2xl card-hover scroll-reveal">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-2">Комплектация заявок</h3>
+        <p class="text-slate-400 text-sm">Подберём и укомплектуем заявку на весь спектр кабельной и электротехнической продукции</p>
+      </div>
+
+      <div class="text-center p-6 bg-slate-900 border border-slate-800 rounded-2xl card-hover scroll-reveal" style="transition-delay:0.1s">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-orange-700 to-orange-900 flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-2">Изготовление по ТУ</h3>
+        <p class="text-slate-400 text-sm">Кабель и провод по техническим условиям заказчика. Любое сечение, длина и конфигурация</p>
+      </div>
+
+      <div class="text-center p-6 bg-slate-900 border border-slate-800 rounded-2xl card-hover scroll-reveal" style="transition-delay:0.2s">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-green-700 to-green-900 flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-2">Техническая консультация</h3>
+        <p class="text-slate-400 text-sm">Профессиональный подбор продукции по вашему техническому заданию и проектной документации</p>
+      </div>
+
+      <div class="text-center p-6 bg-slate-900 border border-slate-800 rounded-2xl card-hover scroll-reveal" style="transition-delay:0.3s">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-700 to-purple-900 flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-2">Поставка в регионы</h3>
+        <p class="text-slate-400 text-sm">Доставка кабельной продукции по Актау и всей Мангистауской области. Возможна отгрузка по РК</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ PRICE LISTS ═══ -->
+<section id="pricelists" class="theme-surface py-24 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Цены
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">Прайс-листы</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">Актуальные цены на кабельно-проводниковую продукцию. Прайс обновляется регулярно.</p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+      <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover scroll-reveal flex flex-col">
+        <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 rounded-xl bg-green-900/50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+          </div>
+          <span class="px-2.5 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full">Актуальный</span>
+        </div>
+        <h3 class="text-white font-bold mb-1">Прайс на кабели</h3>
+        <p class="text-slate-500 text-sm mb-1">Дата: 06 июня 2026 г.</p>
+        <p class="text-slate-400 text-sm flex-1 mb-4">Прайс-лист на все марки кабелей и проводов в наличии. Формат XLS.</p>
+        <a href="files/prays_na_kabelya_060626_g_—_(1)__c69be076df12956e71edf7c99bd32176.xls" download
+           class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-green-700/40 hover:bg-green-600/60 border border-green-700/40 text-green-300 hover:text-green-200 text-sm font-semibold rounded-xl transition-all">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+          </svg>
+          Скачать XLS
+        </a>
+      </div>
+
+      <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover scroll-reveal flex flex-col" style="transition-delay:0.05s">
+        <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 rounded-xl bg-teal-900/50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+            </svg>
+          </div>
+          <span class="px-2.5 py-1 bg-teal-500/20 border border-teal-500/30 text-teal-400 text-xs font-bold rounded-full">Актуальный</span>
+        </div>
+        <h3 class="text-white font-bold mb-1">Общий прайс на продукцию</h3>
+        <p class="text-slate-500 text-sm mb-1">Вся номенклатура</p>
+        <p class="text-slate-400 text-sm flex-1 mb-4">Полный прайс-лист по всем группам товаров: кабель, провод, аксессуары, электротехника. Формат XLSX.</p>
+        <a href="files/obschiy_prays__01b5a925960a7b6557896b9aa3aa5046.xlsx" download
+           class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-teal-700/40 hover:bg-teal-600/60 border border-teal-700/40 text-teal-300 hover:text-teal-200 text-sm font-semibold rounded-xl transition-all">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+          </svg>
+          Скачать XLSX
+        </a>
+      </div>
+
+      <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover scroll-reveal flex flex-col" style="transition-delay:0.1s">
+        <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-900/50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <span class="px-2.5 py-1 bg-brand-500/20 border border-brand-500/30 text-brand-400 text-xs font-bold rounded-full">Запрос</span>
+        </div>
+        <h3 class="text-white font-bold mb-1">Прайс под ваш запрос</h3>
+        <p class="text-slate-500 text-sm mb-1">Индивидуальный расчёт</p>
+        <p class="text-slate-400 text-sm flex-1 mb-4">Пришлите список нужных позиций — подготовим персональный прайс с актуальными ценами.</p>
+        <a href="mailto:aktaukabel.13@mail.ru?subject=Запрос%20прайс-листа"
+           class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand-700/40 hover:bg-brand-600/60 border border-brand-700/40 text-brand-300 hover:text-brand-200 text-sm font-semibold rounded-xl transition-all">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          Отправить запрос
+        </a>
+      </div>
+
+      <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover scroll-reveal flex flex-col" style="transition-delay:0.15s">
+        <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 rounded-xl bg-orange-900/50 flex items-center justify-center">
+            <svg class="w-6 h-6 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+          </div>
+          <span class="px-2.5 py-1 bg-orange-500/20 border border-orange-500/30 text-orange-400 text-xs font-bold rounded-full">Звонок</span>
+        </div>
+        <h3 class="text-white font-bold mb-1">Узнать цену по телефону</h3>
+        <p class="text-slate-500 text-sm mb-1">Быстрый ответ</p>
+        <p class="text-slate-400 text-sm flex-1 mb-4">Позвоните нам — менеджер мгновенно сообщит цену на нужную позицию и наличие на складе.</p>
+        <a href="tel:609335"
+           class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-orange-700/40 hover:bg-orange-600/60 border border-orange-700/40 text-orange-300 hover:text-orange-200 text-sm font-semibold rounded-xl transition-all">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          60-93-35
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ INSTAGRAM ═══ -->
+<section id="instagram" class="theme-surface py-24 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Соцсети
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">Мы в Instagram</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">Новости, наличие на складе и фото продукции — подписывайтесь на <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="text-brand-400 hover:text-brand-300 font-semibold">@energia_m</a></p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-8">
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal">
+        <img src="img/instagram/ig-cable-office.jpg" alt="Кабельная продукция Казэнергокабель" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors flex items-center justify-center">
+          <svg class="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal" style="transition-delay:0.05s">
+        <img src="img/instagram/ig-storefront-sunset.jpg" alt="Торговый дом Энергия — вывеска" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors flex items-center justify-center">
+          <svg class="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal" style="transition-delay:0.1s">
+        <img src="img/instagram/ig-socket-demo.jpg" alt="Демонстрация огнестойкости электрофурнитуры" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors flex items-center justify-center">
+          <svg class="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal" style="transition-delay:0.15s">
+        <img src="img/instagram/ig-chandelier-shop.jpg" alt="Шоу-рум освещения" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors flex items-center justify-center">
+          <svg class="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal" style="transition-delay:0.2s">
+        <img src="img/instagram/ig-generator.jpg" alt="Генераторы в наличии" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors flex items-center justify-center">
+          <svg class="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="group relative aspect-square rounded-2xl overflow-hidden scroll-reveal" style="transition-delay:0.25s">
+        <img src="img/instagram/ig-team-mall.jpg" alt="Наша команда" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-colors flex items-end justify-center pb-2">
+          <span class="text-white text-xs font-bold flex items-center gap-1">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Все фото
+          </span>
+        </div>
+      </a>
+    </div>
+
+    <div class="text-center scroll-reveal">
+      <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 hover:opacity-90 text-white font-bold rounded-2xl transition-all shadow-xl">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.98-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.198-4.354-2.618-6.782-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        Подписаться @energia_m
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ CTA BAND ═══ -->
+<section class="py-20 relative overflow-hidden">
+  <div class="absolute inset-0 cta-gradient opacity-90"></div>
+  <div class="absolute inset-0 opacity-5">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="grid2" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#grid2)"/>
+    </svg>
+  </div>
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center scroll-reveal">
+    <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">
+      Готовы сделать заказ?
+    </h2>
+    <p class="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
+      Свяжитесь с нами любым удобным способом — ответим быстро, подберём продукцию и рассчитаем стоимость
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="tel:609335" class="px-8 py-3.5 bg-white text-brand-800 font-bold rounded-2xl hover:bg-blue-50 transition-all shadow-xl">
+        Позвонить сейчас
+      </a>
+      <a href="mailto:aktaukabel.13@mail.ru" class="px-8 py-3.5 glass text-white font-bold rounded-2xl hover:bg-white/20 transition-all border border-white/30">
+        Написать на email
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ CONTACTS ═══ -->
+<section id="contacts" class="theme-surface py-24 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 scroll-reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-800 bg-brand-950/50 text-brand-400 text-sm font-medium mb-4">
+        Контакты
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">Свяжитесь с нами</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">Готовы ответить на любые вопросы по ассортименту, ценам и условиям работы</p>
+      <div class="section-divider max-w-xs mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6 mb-10">
+
+      <!-- Phone block -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 scroll-reveal">
+        <div class="w-12 h-12 rounded-xl bg-brand-900/60 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-4">Телефоны</h3>
+        <div class="space-y-3">
+          <div>
+            <a href="tel:609335" class="text-brand-400 hover:text-brand-300 font-semibold text-lg transition-colors block">60-93-35</a>
+            <span class="text-slate-500 text-xs">Отдел продаж</span>
+          </div>
+          <div>
+            <a href="tel:609336" class="text-brand-400 hover:text-brand-300 font-semibold text-lg transition-colors block">60-93-36</a>
+            <span class="text-slate-500 text-xs">Доп. номер</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email block -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 scroll-reveal" style="transition-delay:0.1s">
+        <div class="w-12 h-12 rounded-xl bg-orange-900/60 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-4">Email</h3>
+        <div class="space-y-3">
+          <div>
+            <a href="mailto:aktaukabel.13@mail.ru" class="text-orange-400 hover:text-orange-300 font-medium transition-colors break-all block">aktaukabel.13@mail.ru</a>
+            <span class="text-slate-500 text-xs">Основная почта</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Company block -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 scroll-reveal" style="transition-delay:0.2s">
+        <div class="w-12 h-12 rounded-xl bg-purple-900/60 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+          </svg>
+        </div>
+        <h3 class="text-white font-bold mb-4">Реквизиты</h3>
+        <div class="space-y-2 text-sm">
+          <div>
+            <span class="text-slate-500 text-xs uppercase tracking-wide block mb-0.5">Организация</span>
+            <span class="text-slate-300">ТОО «АктауЭнергоКабель»</span>
+          </div>
+          <div>
+            <span class="text-slate-500 text-xs uppercase tracking-wide block mb-0.5">Принадлежность</span>
+            <span class="text-slate-300">Филиал АО «Казэнергокабель»</span>
+          </div>
+          <div>
+            <span class="text-slate-500 text-xs uppercase tracking-wide block mb-0.5">Город</span>
+            <span class="text-slate-300">Актау, Казахстан</span>
+          </div>
+          <div>
+            <span class="text-slate-500 text-xs uppercase tracking-wide block mb-0.5">Instagram</span>
+            <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="text-brand-400 hover:text-brand-300 transition-colors">@energia_m</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact form -->
+    <div class="max-w-2xl mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-8 scroll-reveal">
+      <h3 class="text-white font-bold text-xl mb-6 text-center">Оставить заявку</h3>
+      <form id="contact-form" class="space-y-4" onsubmit="handleSubmit(event)">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-slate-400 text-sm mb-1.5">Ваше имя</label>
+            <input id="form-name" type="text" placeholder="Иван Иванов" required
+              class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all text-sm"/>
+          </div>
+          <div>
+            <label class="block text-slate-400 text-sm mb-1.5">Телефон</label>
+            <input id="form-phone" type="tel" placeholder="+7 (700) 000-00-00" required
+              class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all text-sm"/>
+          </div>
+        </div>
+        <div>
+          <label class="block text-slate-400 text-sm mb-1.5">Компания (необязательно)</label>
+          <input id="form-company" type="text" placeholder="Название организации"
+            class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all text-sm"/>
+        </div>
+        <div>
+          <label class="block text-slate-400 text-sm mb-1.5">Что нужно?</label>
+          <textarea id="form-request" rows="4" placeholder="Укажите марки кабелей, сечения, количество (метраж)..." required
+            class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all text-sm resize-none"></textarea>
+        </div>
+        <button type="submit"
+          class="w-full py-3.5 flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white font-bold rounded-xl transition-all shadow-lg shadow-green-900/50">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.08a8.2 8.2 0 01-4.17-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.16 8.16 0 01-1.26-4.33c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 012.4 5.8c0 4.53-3.68 8.17-8.2 8.17zm4.5-6.13c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01a.9.9 0 00-.65.31c-.22.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.65 4.21 3.72.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          Отправить заявку в WhatsApp
+        </button>
+        <p class="text-slate-500 text-xs text-center">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+      </form>
+      <div id="form-success" class="hidden text-center py-6">
+        <div class="w-16 h-16 rounded-full bg-green-500/20 flex items-center justify-center mx-auto mb-4">
+          <svg class="w-8 h-8 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+          </svg>
+        </div>
+        <h4 class="text-white font-bold text-lg mb-2">Открываем WhatsApp…</h4>
+        <p class="text-slate-400 text-sm">Ваша заявка уже вставлена в сообщение — просто нажмите «Отправить» в WhatsApp</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════ FOOTER ═══ -->
+<footer class="bg-slate-900 border-t border-slate-800 py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+      <!-- Brand -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl overflow-hidden flex-shrink-0">
+            <img src="img/instagram/avatar.jpg" alt="АктауЭнергоКабель" class="w-full h-full object-cover"/>
+          </div>
+          <div>
+            <div class="text-white font-bold text-sm">ТОО «АктауЭнергоКабель»</div>
+            <div class="text-brand-400 text-xs">филиал АО «Казэнергокабель»</div>
+          </div>
+        </div>
+        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+          Поставки кабельно-проводниковой и электросветотехнической продукции в Актау и регионе. Официальный филиал АО «Казэнергокабель».
+        </p>
+        <p class="text-slate-500 text-xs">«Актауэнергокабель» ЖШС — «Казэнергокабель» АҚ Ақтау қаласындағы филиалы</p>
+      </div>
+      <!-- Nav -->
+      <div>
+        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wide">Навигация</h4>
+        <ul class="space-y-2">
+          <li><a href="#catalog" class="text-slate-400 hover:text-white text-sm transition-colors">Каталог продукции</a></li>
+          <li><a href="#techspecs" class="text-slate-400 hover:text-white text-sm transition-colors">Тех. описания</a></li>
+          <li><a href="#advantages" class="text-slate-400 hover:text-white text-sm transition-colors">О компании</a></li>
+          <li><a href="#services" class="text-slate-400 hover:text-white text-sm transition-colors">Услуги</a></li>
+          <li><a href="#pricelists" class="text-slate-400 hover:text-white text-sm transition-colors">Прайс-листы</a></li>
+          <li><a href="#contacts" class="text-slate-400 hover:text-white text-sm transition-colors">Контакты</a></li>
+        </ul>
+      </div>
+      <!-- Contacts -->
+      <div>
+        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wide">Контакты</h4>
+        <ul class="space-y-2">
+          <li>
+            <a href="tel:609335" class="flex items-center gap-2 text-slate-400 hover:text-white text-sm transition-colors">
+              <svg class="w-4 h-4 text-brand-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              60-93-35
+            </a>
+          </li>
+          <li>
+            <a href="tel:609336" class="flex items-center gap-2 text-slate-400 hover:text-white text-sm transition-colors">
+              <svg class="w-4 h-4 text-brand-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              60-93-36
+            </a>
+          </li>
+          <li>
+            <a href="mailto:aktaukabel.13@mail.ru" class="flex items-center gap-2 text-slate-400 hover:text-white text-sm transition-colors">
+              <svg class="w-4 h-4 text-brand-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              aktaukabel.13@mail.ru
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/energia_m" target="_blank" rel="noopener" class="flex items-center gap-2 text-slate-400 hover:text-white text-sm transition-colors">
+              <svg class="w-4 h-4 text-brand-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 3h10a4 4 0 014 4v10a4 4 0 01-4 4H7a4 4 0 01-4-4V7a4 4 0 014-4z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 7.5h.01"/>
+              </svg>
+              @energia_m
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-slate-500 text-sm">© 2025 ТОО «АктауЭнергоКабель». Все права защищены.</p>
+      <p class="text-slate-600 text-xs">г. Актау, Казахстан · aktaukabel.kz</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════ FLOATING WHATSAPP BUTTON ═══ -->
+<a href="https://wa.me/77777335725?text=Здравствуйте!%20Хочу%20узнать%20о%20кабельной%20продукции" target="_blank" rel="noopener"
+   class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center shadow-2xl shadow-green-900/60 hover:scale-110 transition-transform"
+   title="Написать в WhatsApp">
+  <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.08a8.2 8.2 0 01-4.17-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.16 8.16 0 01-1.26-4.33c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 012.4 5.8c0 4.53-3.68 8.17-8.2 8.17zm4.5-6.13c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01a.9.9 0 00-.65.31c-.22.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.65 4.21 3.72.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29z"/>
+  </svg>
+</a>
+
+<script>
+  // Theme toggle
+
+  // Mobile menu
+  const toggle = document.getElementById('menu-toggle');
+  const menu   = document.getElementById('mobile-menu');
+  const open   = document.getElementById('icon-open');
+  const close  = document.getElementById('icon-close');
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+    open.classList.toggle('hidden');
+    close.classList.toggle('hidden');
+  });
+  document.querySelectorAll('.mobile-link').forEach(l => {
+    l.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      open.classList.remove('hidden');
+      close.classList.add('hidden');
+    });
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+  // Form submit — build a pre-filled WhatsApp message from the form fields
+  function handleSubmit(e) {
+    e.preventDefault();
+    const name = document.getElementById('form-name').value.trim();
+    const phone = document.getElementById('form-phone').value.trim();
+    const company = document.getElementById('form-company').value.trim();
+    const request = document.getElementById('form-request').value.trim();
+
+    let message = 'Здравствуйте! Хочу оставить заявку.\n\n';
+    message += 'Имя: ' + name + '\n';
+    message += 'Телефон: ' + phone + '\n';
+    if (company) message += 'Компания: ' + company + '\n';
+    message += 'Что нужно: ' + request;
+
+    window.open('https://wa.me/77777335725?text=' + encodeURIComponent(message), '_blank');
+
+    document.getElementById('contact-form').classList.add('hidden');
+    document.getElementById('form-success').classList.remove('hidden');
+  }
+</script>
+</body>
+</html>

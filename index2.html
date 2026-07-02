@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>АктауЭнергоКабель — Кабельная продукция в Актау</title>
+<meta name="description" content="ТОО «АктауЭнергоКабель» — филиал АО «Казэнергокабель». Поставка кабелей, проводов и электротехнической продукции в Актау."/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+  body{font-family:'Inter',sans-serif}
+  .hscale{transition:transform .35s ease,box-shadow .35s ease}
+  .hscale:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(37,99,235,.12)}
+  .izoom img{transition:transform .5s ease}
+  .izoom:hover img{transform:scale(1.06)}
+  .gtext{background:linear-gradient(135deg,#1d4ed8,#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .ho{background:linear-gradient(135deg,rgba(15,23,42,.88),rgba(29,78,216,.7) 55%,rgba(249,115,22,.3))}
+  details>summary{list-style:none}
+  details>summary::-webkit-details-marker{display:none}
+  details[open] .chev{transform:rotate(180deg)}
+  .chev{transition:transform .25s}
+  .rv{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+  .rv.on{opacity:1;transform:none}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:9999px;font-size:12px;font-weight:700;background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8}
+  .pill{display:inline-block;padding:3px 10px;border-radius:9999px;font-size:11px;font-weight:700}
+</style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+<!-- NAV -->
+<nav class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <a href="#home" class="flex items-center gap-2.5 flex-shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-orange-500 flex items-center justify-center">
+          <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <div class="leading-none">
+          <div class="text-slate-900 font-bold text-sm">АктауЭнергоКабель</div>
+          <div class="text-blue-600 text-[11px] font-medium">филиал АО «Казэнергокабель»</div>
+        </div>
+      </a>
+      <div class="hidden lg:flex items-center gap-0.5 text-sm">
+        <a href="#about"    class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">О компании</a>
+        <a href="#catalog"  class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">Каталог</a>
+        <a href="#gallery"  class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">Продукция</a>
+        <a href="#certs"    class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">Сертификаты</a>
+        <a href="#price"    class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">Прайс</a>
+        <a href="#contacts" class="px-3 py-2 text-slate-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all">Контакты</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="tel:609334" class="hidden sm:flex items-center gap-1.5 text-blue-700 font-semibold text-sm hover:text-blue-800">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          60-93-34
+        </a>
+        <a href="#contacts" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold rounded-xl transition-all">Заявка</a>
+        <button id="mbtn" class="lg:hidden p-2 rounded-lg text-slate-500 hover:bg-slate-100">
+          <svg id="mi" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="mx" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mmenu" class="hidden lg:hidden border-t border-slate-100 bg-white">
+    <div class="px-4 py-3 flex flex-col gap-1">
+      <a href="#about"    class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">О компании</a>
+      <a href="#catalog"  class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">Каталог продукции</a>
+      <a href="#gallery"  class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">Фото продукции</a>
+      <a href="#certs"    class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">Сертификаты</a>
+      <a href="#price"    class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">Прайс-листы</a>
+      <a href="#contacts" class="px-4 py-2.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-700 rounded-xl ml">Контакты</a>
+      <div class="pt-2 mt-1 border-t border-slate-100 flex flex-col gap-2">
+        <a href="tel:609334" class="flex items-center justify-center gap-2 px-4 py-2.5 border-2 border-blue-600 text-blue-700 font-bold text-sm rounded-xl ml">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          60-93-34
+        </a>
+        <a href="#contacts" class="px-4 py-2.5 bg-blue-600 text-white font-bold text-sm rounded-xl text-center ml">Оставить заявку</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="img/hero-factory.jpg" alt="Производство кабеля" class="w-full h-full object-cover"/>
+    <div class="ho absolute inset-0"></div>
+  </div>
+  <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+    <div class="max-w-2xl">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 text-white/90 text-xs font-semibold mb-6 backdrop-blur-sm">
+        <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span>
+        Актау, Казахстан · Официальный филиал АО «Казэнергокабель»
+      </div>
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-5">
+        Кабельная продукция<br/>
+        <span class="text-orange-400">любого сечения</span><br/>
+        и длины
+      </h1>
+      <p class="text-blue-100 text-sm sm:text-lg leading-relaxed mb-7 max-w-xl">
+        ТОО «АктауЭнергоКабель» — поставки кабеля, провода и электротехнической продукции. Комплектация заявок любого объёма. Прямые поставки от производителя.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 mb-10">
+        <a href="#catalog" class="px-7 py-3.5 bg-white text-blue-800 font-bold rounded-2xl hover:bg-blue-50 transition-all shadow-xl text-center text-sm">Смотреть каталог</a>
+        <a href="#contacts" class="px-7 py-3.5 bg-orange-500 hover:bg-orange-600 text-white font-bold rounded-2xl transition-all shadow-xl text-center text-sm">Получить прайс</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-white">500+</div><div class="text-blue-200 text-[10px] font-medium mt-0.5">позиций в наличии</div></div>
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-white">10+</div><div class="text-blue-200 text-[10px] font-medium mt-0.5">лет на рынке</div></div>
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-white">ГОСТ</div><div class="text-blue-200 text-[10px] font-medium mt-0.5">сертифицировано</div></div>
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-white">ТОО</div><div class="text-blue-200 text-[10px] font-medium mt-0.5">официальный филиал</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="bg-blue-700 py-3.5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+      <div class="flex items-center gap-2 text-blue-100 text-xs"><svg class="w-4 h-4 text-orange-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>Сертифицированная продукция</div>
+      <div class="flex items-center gap-2 text-blue-100 text-xs"><svg class="w-4 h-4 text-orange-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>Поставки по всему Казахстану</div>
+      <div class="flex items-center gap-2 text-blue-100 text-xs"><svg class="w-4 h-4 text-orange-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Цены от производителя</div>
+      <div class="flex items-center gap-2 text-blue-100 text-xs"><svg class="w-4 h-4 text-orange-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Консультации специалистов</div>
+      <div class="flex items-center gap-2 text-blue-100 text-xs"><svg class="w-4 h-4 text-orange-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>Изготовление по ТУ заказчика</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="py-16 sm:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div class="rv">
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl overflow-hidden izoom h-52 sm:h-64"><img src="img/hero-factory.jpg" alt="Производство" class="w-full h-full object-cover"/></div>
+          <div class="flex flex-col gap-3">
+            <div class="rounded-2xl overflow-hidden izoom flex-1 min-h-0 h-24 sm:h-auto"><img src="img/industrial.jpg" alt="Производство кабеля" class="w-full h-full object-cover"/></div>
+            <div class="rounded-2xl overflow-hidden izoom flex-1 min-h-0 h-24 sm:h-auto"><img src="img/electrical-install.jpg" alt="Монтаж" class="w-full h-full object-cover"/></div>
+          </div>
+        </div>
+        <div class="mt-3 bg-white border border-slate-200 rounded-2xl px-4 py-3 flex flex-wrap gap-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-blue-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+            <div><div class="text-slate-900 font-bold text-xs">Официальный филиал</div><div class="text-slate-500 text-[11px]">АО «Казэнергокабель»</div></div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-orange-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+            <div><div class="text-slate-900 font-bold text-xs">Прямые поставки</div><div class="text-slate-500 text-[11px]">от производителя</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" style="transition-delay:.1s">
+        <div class="chip mb-5">О компании</div>
+        <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-5">ТОО «АктауЭнергоКабель» —<br/><span class="gtext">филиал АО «Казэнергокабель»</span></h2>
+        <p class="text-slate-600 leading-relaxed mb-4 text-sm sm:text-base">Наша компания осуществляет поставки кабельно-проводниковой и электросветотехнической продукции в г. Актау и Мангистауской области. Мы являемся официальным филиалом АО «Казэнергокабель» — одного из крупнейших производителей кабельной продукции в Казахстане.</p>
+        <p class="text-slate-600 leading-relaxed mb-4 text-sm sm:text-base">Комплектуем заявки на весь спектр кабельно-проводниковой и электросветотехнической продукции. Кабель и провод могут быть изготовлены в соответствии с техническими условиями заказчика.</p>
+        <p class="text-slate-400 text-xs italic mb-7">«Тапсырыс берушінің техникалық шарттарына сай кабель және өткізгіш жасалуы мүмкін» — «Актауэнергокабель» ЖШС</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="bg-white border border-slate-200 rounded-2xl p-4"><div class="w-8 h-8 rounded-xl bg-blue-100 flex items-center justify-center mb-2"><svg class="w-4 h-4 text-blue-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><div class="text-slate-900 font-semibold text-xs mb-1">Гарантия качества</div><div class="text-slate-500 text-[11px]">Вся продукция сертифицирована по ГОСТ</div></div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4"><div class="w-8 h-8 rounded-xl bg-green-100 flex items-center justify-center mb-2"><svg class="w-4 h-4 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg></div><div class="text-slate-900 font-semibold text-xs mb-1">500+ позиций склад</div><div class="text-slate-500 text-[11px]">Отгрузка в день обращения</div></div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4"><div class="w-8 h-8 rounded-xl bg-orange-100 flex items-center justify-center mb-2"><svg class="w-4 h-4 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div><div class="text-slate-900 font-semibold text-xs mb-1">Опытная команда</div><div class="text-slate-500 text-[11px]">Консультации рус. / каз.</div></div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4"><div class="w-8 h-8 rounded-xl bg-purple-100 flex items-center justify-center mb-2"><svg class="w-4 h-4 text-purple-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg></div><div class="text-slate-900 font-semibold text-xs mb-1">Изготовление по ТУ</div><div class="text-slate-500 text-[11px]">Любое сечение под заказ</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="gallery" class="py-16 sm:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv">
+      <div class="chip mx-auto mb-4">Наша продукция</div>
+      <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Широкий ассортимент<br/><span class="gtext">кабельной продукции</span></h2>
+      <p class="text-slate-500 max-w-xl mx-auto text-sm">Силовые кабели, провода, наконечники и аксессуары для любых задач</p>
+    </div>
+    <!-- row 1 -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
+      <div class="sm:col-span-2 rounded-2xl overflow-hidden izoom relative h-56 sm:h-72 rv">
+        <img src="img/cables-color.jpg" alt="Силовые кабели" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div>
+        <span class="absolute bottom-4 left-4 pill bg-white/20 text-white border border-white/30 backdrop-blur-sm text-xs">Силовые кабели</span>
+      </div>
+      <div class="flex sm:flex-col gap-3">
+        <div class="rounded-2xl overflow-hidden izoom relative flex-1 h-32 sm:h-auto rv" style="transition-delay:.05s">
+          <img src="img/wire-copper.jpg" alt="Медный провод" class="w-full h-full object-cover"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-transparent to-transparent"></div>
+          <span class="absolute bottom-2 left-3 pill bg-white/20 text-white border border-white/30 backdrop-blur-sm text-[10px]">Медный провод</span>
+        </div>
+        <div class="rounded-2xl overflow-hidden izoom relative flex-1 h-32 sm:h-auto rv" style="transition-delay:.1s">
+          <img src="img/cable-vvg.jpg" alt="Кабель ВВГ" class="w-full h-full object-cover"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-transparent to-transparent"></div>
+          <span class="absolute bottom-2 left-3 pill bg-white/20 text-white border border-white/30 backdrop-blur-sm text-[10px]">Кабель ВВГ / АВВГ</span>
+        </div>
+      </div>
+    </div>
+    <!-- row 2 -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-3">
+      <div class="rounded-2xl overflow-hidden izoom relative h-36 rv"><img src="img/armored-cable.jpg" alt="Бронированный" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div><span class="absolute bottom-2 left-2 right-2 text-white text-[10px] font-bold leading-tight">Бронированный АВБбШв</span></div>
+      <div class="rounded-2xl overflow-hidden izoom relative h-36 rv" style="transition-delay:.06s"><img src="img/flexible-cable.jpg" alt="Гибкий КГ" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div><span class="absolute bottom-2 left-2 right-2 text-white text-[10px] font-bold leading-tight">Гибкий кабель КГ</span></div>
+      <div class="rounded-2xl overflow-hidden izoom relative h-36 rv" style="transition-delay:.12s"><img src="img/electrical-install.jpg" alt="Монтаж" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div><span class="absolute bottom-2 left-2 right-2 text-white text-[10px] font-bold leading-tight">Монтаж и прокладка</span></div>
+      <div class="rounded-2xl overflow-hidden izoom relative h-36 rv" style="transition-delay:.18s"><img src="img/industrial.jpg" alt="Промышленные" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div><span class="absolute bottom-2 left-2 right-2 text-white text-[10px] font-bold leading-tight">Промышленные поставки</span></div>
+    </div>
+    <!-- row 3 -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div class="rounded-2xl overflow-hidden izoom relative h-44 rv"><img src="img/power-lines.jpg" alt="ВЛ" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/65 via-transparent to-transparent"></div><span class="absolute bottom-3 left-4 pill bg-white/15 text-white border border-white/25 backdrop-blur-sm text-xs">Провода ВЛ — АС, СИП</span></div>
+      <div class="rounded-2xl overflow-hidden izoom relative h-44 rv" style="transition-delay:.08s"><img src="img/control-cable.jpg" alt="Контрольный" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/65 via-transparent to-transparent"></div><span class="absolute bottom-3 left-4 pill bg-white/15 text-white border border-white/25 backdrop-blur-sm text-xs">Контрольный кабель КВВГ</span></div>
+      <div class="rounded-2xl overflow-hidden izoom relative h-44 rv" style="transition-delay:.16s"><img src="img/terminals.jpg" alt="Наконечники" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-gradient-to-t from-slate-900/65 via-transparent to-transparent"></div><span class="absolute bottom-3 left-4 pill bg-white/15 text-white border border-white/25 backdrop-blur-sm text-xs">Наконечники ТМЛ / ТА</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalog" class="py-16 sm:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv">
+      <div class="chip mx-auto mb-4">Ассортимент</div>
+      <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Каталог продукции</h2>
+      <p class="text-slate-500 max-w-xl mx-auto text-sm">Более 500 позиций кабелей, проводов и комплектующих</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv">
+        <div class="h-40 overflow-hidden izoom"><img src="img/cables-color.jpg" alt="Алюминиевый кабель" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Кабель алюминиевый силовой</h3><span class="pill bg-blue-100 text-blue-700 flex-shrink-0">Al</span></div>
+        <p class="text-slate-500 text-xs mb-3">Виниловая изоляция. АВВГ, АВВГ-П, АВВГ-Пнг(А), АсВВГ, АсППВ</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed"><b class="text-slate-700">АВВГ:</b> 3×25+1×16, 3×50+1×35, 3×120+1×70, 3×185+1×120, 3×240+1×120, 4×2,5, 4×16, 5×4, 5×10<br/><b class="text-slate-700">АВВГ-П:</b> 2×2,5, 2×6, 2×16, 3×6 · <b class="text-slate-700">АВВГ-Пнг(А):</b> 2×2,5, 3×2,5 · <b class="text-slate-700">АсВВГ:</b> 2×6 · <b class="text-slate-700">АсППВ:</b> 2×2,5</div></details></div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv" style="transition-delay:.05s">
+        <div class="h-40 overflow-hidden izoom"><img src="img/armored-cable.jpg" alt="АВБбШв" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Кабель алюминиевый бронированный</h3><span class="pill bg-indigo-100 text-indigo-700 flex-shrink-0">АВБбШв</span></div>
+        <p class="text-slate-500 text-xs mb-3">Для прокладки в земле и агрессивных средах. Стальная броня.</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed">3×6+1×4, 3×16+1×10, 3×35+1×16, 3×50+1×35, 3×95+1×50, 3×120+1×70, 3×185+1×95, 3×240+1×120, 4×2,5, 4×10, 4×16, 4×35, 4×50, 4×95</div></details></div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv" style="transition-delay:.1s">
+        <div class="h-40 overflow-hidden izoom"><img src="img/cable-vvg.jpg" alt="ВВГ" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Кабель медный силовой</h3><span class="pill bg-orange-100 text-orange-700 flex-shrink-0">Cu</span></div>
+        <p class="text-slate-500 text-xs mb-3">ВВГ, ВВГ-П, ВВГнг, ВВГнг(А)-LS, ВПП — виниловая изоляция</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed"><b class="text-slate-700">ВВГ:</b> 3×4+1×2,5, 3×10+1×6, 3×25+1×10/16, 3×35+1×16/25, 3×50+1×35, 3×95+1×50, 3×150+1×70, 4×4, 5×1,5, 5×4, 5×10<br/><b class="text-slate-700">ВВГнг(А)-LS:</b> 2×2,5, 2×4, 3×2,5, 3×6, 4×2,5, 5×2,5, 5×6, 5×10 · <b class="text-slate-700">ВПП:</b> 2,5-380В, 6-380В, 10-0,660кВ</div></details></div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv" style="transition-delay:.15s">
+        <div class="h-40 overflow-hidden izoom"><img src="img/flexible-cable.jpg" alt="КГ" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Кабель медный бронированный + гибкий</h3><span class="pill bg-yellow-100 text-yellow-700 flex-shrink-0">КГ</span></div>
+        <p class="text-slate-500 text-xs mb-3">ВБбШв, ВБбШнг, ПвКбШнг · КГ, КГТП, РПШ, РКГМ</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed"><b class="text-slate-700">ВБбШв:</b> 3×25+1×16, 3×50+1×25, 3×70+1×35, 4×1,5, 4×35, 4×120, 4×150, 5×4, 5×16, 5×25 · <b class="text-slate-700">ПвКбШнг:</b> 4×2,5<br/><b class="text-slate-700">КГ:</b> 2×1,5, 3×1,5, 3×6, 3×16+1×10, 3×25+1×16, 3×35+1×16, 3×50+1×25, 4×2,5, 5×4, 5×10, 5×50<br/><b class="text-slate-700">КГТП:</b> 1×35/50-380В, 3×2,5-660В, 3×16+1×10-380В и др. · <b class="text-slate-700">РКГМ:</b> 2,5; 6</div></details></div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv" style="transition-delay:.2s">
+        <div class="h-40 overflow-hidden izoom"><img src="img/control-cable.jpg" alt="КВВГ" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Кабель контрольный</h3><span class="pill bg-green-100 text-green-700 flex-shrink-0">КВВГ</span></div>
+        <p class="text-slate-500 text-xs mb-3">КВВГЭ, КВБбШв, КВБбШнгLS — экранированный, негорючий, бронированный</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed"><b class="text-slate-700">КВВГЭ:</b> 4×1,5, 4×2,5, 5×1,5, 10×1,5, 19×1,5<br/><b class="text-slate-700">КВБбШв:</b> 14×1,5, 14×2,5, 19×1,5, 37×1,5 · <b class="text-slate-700">КВБбШнгLS:</b> 7×1,5, 16×1,5, 32×0,75<br/><b class="text-slate-700">ПвКбШнгFR(LS):</b> 2×1,5, 2×2,5, 3×16, 3×35, 3×95, 4×95</div></details></div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hscale rv" style="transition-delay:.25s">
+        <div class="h-40 overflow-hidden izoom"><img src="img/wire-copper.jpg" alt="Провода монтажные" class="w-full h-full object-cover"/></div>
+        <div class="p-4"><div class="flex items-start justify-between gap-2 mb-2"><h3 class="text-slate-900 font-bold text-sm leading-tight">Провода монтажные + ВЛ + Аксессуары</h3><span class="pill bg-teal-100 text-teal-700 flex-shrink-0">ПВ / АС</span></div>
+        <p class="text-slate-500 text-xs mb-3">ПВ-3, ПВС, NYM, ПНСВ, АПВ · АС, СИП-4 · ТМЛ, ТА, DTL, ГМ, ГА, RG-6</p>
+        <details><summary class="flex items-center gap-1.5 cursor-pointer text-blue-600 text-xs font-semibold">Типоразмеры<svg class="chev w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed"><b class="text-slate-700">ПВ-3:</b> 0,75–70 мм² · <b class="text-slate-700">ПВС:</b> 2×0,75–5×2,5 · <b class="text-slate-700">NYM:</b> 2×2,5 · <b class="text-slate-700">ПНСВ:</b> 1×1,2<br/><b class="text-slate-700">АС:</b> 50/8, 95/16 · <b class="text-slate-700">СИП-4:</b> 2×16 · <b class="text-slate-700">APВ:</b> 16, 50<br/><b class="text-slate-700">ТМЛ:</b> 2,5–50 мм² · <b class="text-slate-700">ТА:</b> 10–240 мм² · <b class="text-slate-700">DTL(IEK):</b> 10–70 мм²<br/><b class="text-slate-700">ГМ/ГА/ГМЛ:</b> 4–185 мм² · <b class="text-slate-700">АММН:</b> 16–150 мм² · <b class="text-slate-700">RG-6, F/UTP Cat.5e/6e</b></div></details></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certs" class="py-16 sm:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv">
+      <div class="chip mx-auto mb-4">Документы</div>
+      <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Сертификаты <span class="gtext">и документация</span></h2>
+      <p class="text-slate-500 max-w-xl mx-auto text-sm">Вся продукция сертифицирована в соответствии с требованиями ГОСТ и техническими регламентами Республики Казахстан</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv">
+        <div class="w-11 h-11 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-blue-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Сертификат соответствия ГОСТ</div><div class="text-slate-500 text-xs leading-relaxed">Силовые кабели АВВГ, ВВГ. Соответствие ГОСТ 16442-80 и ГОСТ Р 53769-2010</div><span class="mt-2 pill bg-green-100 text-green-700 text-[10px]">Действует</span></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv" style="transition-delay:.06s">
+        <div class="w-11 h-11 rounded-xl bg-orange-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Сертификат — бронированные кабели</div><div class="text-slate-500 text-xs leading-relaxed">АВБбШв, ВБбШв, КВБбШв. Соответствие ГОСТ 18410-73 и ГОСТ 7006-72</div><span class="mt-2 pill bg-green-100 text-green-700 text-[10px]">Действует</span></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv" style="transition-delay:.12s">
+        <div class="w-11 h-11 rounded-xl bg-purple-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-purple-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Сертификат пожарной безопасности</div><div class="text-slate-500 text-xs leading-relaxed">Кабели нг, нг-LS, нг-HF. Требования пожарной безопасности РК</div><span class="mt-2 pill bg-green-100 text-green-700 text-[10px]">Действует</span></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv" style="transition-delay:.18s">
+        <div class="w-11 h-11 rounded-xl bg-teal-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Свидетельство гос. регистрации</div><div class="text-slate-500 text-xs leading-relaxed">ТОО «АктауЭнергоКабель» зарегистрировано в РК. Плательщик НДС.</div><span class="mt-2 pill bg-blue-100 text-blue-700 text-[10px]">РК</span></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv" style="transition-delay:.24s">
+        <div class="w-11 h-11 rounded-xl bg-red-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Декларация соответствия ТР ТС</div><div class="text-slate-500 text-xs leading-relaxed">ТР ТС 004/2011 и ТР ТС 020/2011 — Технический регламент Таможенного союза</div><span class="mt-2 pill bg-green-100 text-green-700 text-[10px]">ТС</span></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex gap-4 items-start hscale rv" style="transition-delay:.3s">
+        <div class="w-11 h-11 rounded-xl bg-indigo-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-indigo-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+        <div><div class="text-slate-900 font-bold text-sm mb-1">Сертификат на гибкие кабели</div><div class="text-slate-500 text-xs leading-relaxed">КГ, КГТП, РПШ, РКГМ. Соответствие ГОСТ 24334-80 и требованиям ПУЭ</div><span class="mt-2 pill bg-green-100 text-green-700 text-[10px]">Действует</span></div>
+      </div>
+    </div>
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4 rv">
+      <div class="w-11 h-11 rounded-xl bg-blue-600 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+      <div class="flex-1"><div class="text-slate-900 font-bold text-sm mb-1">Нужны копии сертификатов?</div><div class="text-slate-600 text-xs sm:text-sm">Запросите копии сертификатов соответствия на любую позицию каталога — отправим на email</div></div>
+      <a href="mailto:aktaukabel.13@mail.ru?subject=Запрос сертификатов" class="flex-shrink-0 w-full sm:w-auto px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold rounded-xl transition-all text-center">Запросить</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-16 sm:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv"><div class="chip mx-auto mb-4">Услуги</div><h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Что мы предлагаем</h2></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 hscale rv"><div class="h-36 overflow-hidden izoom"><img src="img/order-desk.jpg" alt="Комплектация" class="w-full h-full object-cover"/></div><div class="p-4"><h3 class="text-slate-900 font-bold mb-1.5 text-sm">Комплектация заявок</h3><p class="text-slate-500 text-xs">Весь спектр кабельной и электротехнической продукции в одной заявке</p></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 hscale rv" style="transition-delay:.08s"><div class="h-36 overflow-hidden izoom"><img src="img/industrial.jpg" alt="Изготовление по ТУ" class="w-full h-full object-cover"/></div><div class="p-4"><h3 class="text-slate-900 font-bold mb-1.5 text-sm">Изготовление по ТУ</h3><p class="text-slate-500 text-xs">Кабель и провод по техническим условиям заказчика</p></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 hscale rv" style="transition-delay:.16s"><div class="h-36 overflow-hidden izoom"><img src="img/consult.jpg" alt="Консультация" class="w-full h-full object-cover"/></div><div class="p-4"><h3 class="text-slate-900 font-bold mb-1.5 text-sm">Техническая консультация</h3><p class="text-slate-500 text-xs">Подбор продукции по ТЗ и проектной документации</p></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 hscale rv" style="transition-delay:.24s"><div class="h-36 overflow-hidden izoom"><img src="img/delivery.jpg" alt="Поставка" class="w-full h-full object-cover"/></div><div class="p-4"><h3 class="text-slate-900 font-bold mb-1.5 text-sm">Поставка в регионы</h3><p class="text-slate-500 text-xs">Доставка по Актау, Мангистауской области и всей РК</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price" class="py-16 sm:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv"><div class="chip mx-auto mb-4">Цены</div><h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Прайс-листы</h2><p class="text-slate-500 text-sm max-w-xl mx-auto">Актуальные цены. Последняя версия от <b>25 марта 2025 г.</b></p></div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-3xl mx-auto">
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hscale rv flex flex-col">
+        <div class="w-11 h-11 rounded-xl bg-green-100 flex items-center justify-center mb-3"><svg class="w-5 h-5 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></div>
+        <span class="pill bg-green-100 text-green-700 self-start mb-3 text-[10px]">Актуальный · 25.03.2025</span>
+        <h3 class="text-slate-900 font-bold text-sm mb-1.5">Общий прайс на кабель</h3>
+        <p class="text-slate-500 text-xs flex-1 mb-4">Все марки кабелей и проводов. Формат XLS.</p>
+        <a href="http://aktaukabel.kz/uploads/docfiles/nash_prays_na_kabel_(novyiy)_aek_25032025g_...xls" class="flex items-center justify-center gap-1.5 px-4 py-2.5 bg-green-600 hover:bg-green-700 text-white text-xs font-bold rounded-xl transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          Скачать XLS
+        </a>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hscale rv flex flex-col" style="transition-delay:.08s">
+        <div class="w-11 h-11 rounded-xl bg-blue-100 flex items-center justify-center mb-3"><svg class="w-5 h-5 text-blue-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+        <span class="pill bg-blue-100 text-blue-700 self-start mb-3 text-[10px]">Индивидуальный расчёт</span>
+        <h3 class="text-slate-900 font-bold text-sm mb-1.5">Прайс под ваш запрос</h3>
+        <p class="text-slate-500 text-xs flex-1 mb-4">Пришлите список позиций — подготовим персональный прайс.</p>
+        <a href="mailto:aktaukabel.13@mail.ru?subject=Запрос%20прайс-листа" class="flex items-center justify-center gap-1.5 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-all">Запросить по email</a>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hscale rv flex flex-col" style="transition-delay:.16s">
+        <div class="w-11 h-11 rounded-xl bg-orange-100 flex items-center justify-center mb-3"><svg class="w-5 h-5 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+        <span class="pill bg-orange-100 text-orange-700 self-start mb-3 text-[10px]">Быстрый ответ</span>
+        <h3 class="text-slate-900 font-bold text-sm mb-1.5">Узнать цену по телефону</h3>
+        <p class="text-slate-500 text-xs flex-1 mb-4">Позвоните — менеджер сообщит цену и наличие.</p>
+        <a href="tel:609334" class="flex items-center justify-center gap-1.5 px-4 py-2.5 bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold rounded-xl transition-all">Позвонить 60-93-34</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="relative py-14 sm:py-20 overflow-hidden">
+  <div class="absolute inset-0"><img src="img/hero-factory.jpg" alt="" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-blue-800/87"></div></div>
+  <div class="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center rv">
+    <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">Готовы сделать заказ?</h2>
+    <p class="text-blue-200 mb-6 text-sm sm:text-base">Свяжитесь с нами — ответим быстро, подберём продукцию и рассчитаем стоимость</p>
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+      <a href="tel:609334" class="px-7 py-3.5 bg-white text-blue-800 font-bold rounded-2xl hover:bg-blue-50 transition-all shadow-xl text-sm text-center">Позвонить: 60-93-34</a>
+      <a href="mailto:aktaukabel.13@mail.ru" class="px-7 py-3.5 bg-orange-500 hover:bg-orange-600 text-white font-bold rounded-2xl transition-all shadow-xl text-sm text-center">Написать на email</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts" class="py-16 sm:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10 rv"><div class="chip mx-auto mb-4">Контакты</div><h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-3">Свяжитесь с нами</h2><p class="text-slate-500 text-sm">Готовы ответить на любые вопросы по ассортименту и ценам</p></div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="space-y-4 rv">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-slate-900 font-bold mb-4 text-xs uppercase tracking-widest">Телефоны</h3>
+          <div class="space-y-3">
+            <div><a href="tel:609334" class="text-blue-600 font-black text-2xl hover:text-blue-700 transition-colors">60-93-34</a><div class="text-slate-400 text-xs">Отдел продаж</div></div>
+            <div class="grid grid-cols-2 gap-3 pt-2 border-t border-slate-100">
+              <div><a href="tel:609335" class="text-blue-600 font-bold text-lg hover:text-blue-700 transition-colors block">60-93-35</a><div class="text-slate-400 text-xs">Дополнительный</div></div>
+              <div><a href="tel:609336" class="text-blue-600 font-bold text-lg hover:text-blue-700 transition-colors block">60-93-36</a><div class="text-slate-400 text-xs">Факс</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-slate-900 font-bold mb-3 text-xs uppercase tracking-widest">Email</h3>
+          <div class="space-y-2">
+            <div><a href="mailto:aktaukabel.13@mail.ru" class="text-orange-500 hover:text-orange-600 font-semibold text-sm break-all">aktaukabel.13@mail.ru</a><span class="text-slate-400 text-xs ml-2">— основная</span></div>
+            <div><a href="mailto:altynai_energy@mail.ru" class="text-orange-500 hover:text-orange-600 font-semibold text-sm break-all">altynai_energy@mail.ru</a><span class="text-slate-400 text-xs ml-2">— дополнит.</span></div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-slate-900 font-bold mb-3 text-xs uppercase tracking-widest">Реквизиты</h3>
+          <div class="space-y-1.5 text-sm">
+            <div class="flex gap-2 flex-wrap"><span class="text-slate-400 flex-shrink-0">Организация:</span><span class="text-slate-700 font-medium">ТОО «АктауЭнергоКабель»</span></div>
+            <div class="flex gap-2 flex-wrap"><span class="text-slate-400 flex-shrink-0">Принадлежность:</span><span class="text-slate-700 font-medium">Филиал АО «Казэнергокабель»</span></div>
+            <div class="flex gap-2 flex-wrap"><span class="text-slate-400 flex-shrink-0">Город:</span><span class="text-slate-700 font-medium">г. Актау, Казахстан</span></div>
+            <div class="flex gap-2 flex-wrap"><span class="text-slate-400 flex-shrink-0">Сайт:</span><a href="http://aktaukabel.kz" class="text-blue-600 hover:underline font-medium">aktaukabel.kz</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" style="transition-delay:.1s">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6">
+          <h3 class="text-slate-900 font-bold text-xl mb-1">Оставить заявку</h3>
+          <p class="text-slate-500 text-sm mb-5">Опишите, что нужно — свяжемся и подготовим предложение</p>
+          <form id="cform" onsubmit="doSubmit(event)" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div><label class="block text-slate-700 text-xs font-semibold mb-1.5">Ваше имя *</label><input type="text" required placeholder="Иван Иванов" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-sm transition-all"/></div>
+              <div><label class="block text-slate-700 text-xs font-semibold mb-1.5">Телефон *</label><input type="tel" required placeholder="+7 (700) 000-00-00" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-sm transition-all"/></div>
+            </div>
+            <div><label class="block text-slate-700 text-xs font-semibold mb-1.5">Компания</label><input type="text" placeholder="Название организации" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-sm transition-all"/></div>
+            <div><label class="block text-slate-700 text-xs font-semibold mb-1.5">Email</label><input type="email" placeholder="your@email.com" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-sm transition-all"/></div>
+            <div><label class="block text-slate-700 text-xs font-semibold mb-1.5">Что нужно? *</label><textarea rows="4" required placeholder="Марки кабелей, сечения, метраж..." class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-sm transition-all resize-none"></textarea></div>
+            <button type="submit" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl transition-all text-sm">Отправить заявку</button>
+            <p class="text-slate-400 text-[11px] text-center">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+          </form>
+          <div id="fsuccess" class="hidden text-center py-8">
+            <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-3"><svg class="w-7 h-7 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+            <h4 class="text-slate-900 font-bold text-lg mb-1">Заявка отправлена!</h4>
+            <p class="text-slate-500 text-sm">Мы свяжемся с вами в ближайшее время</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 py-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+      <div class="sm:col-span-2 lg:col-span-2">
+        <div class="flex items-center gap-2.5 mb-3">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-orange-500 flex items-center justify-center"><svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+          <div><div class="text-white font-bold text-sm">ТОО «АктауЭнергоКабель»</div><div class="text-blue-400 text-xs">филиал АО «Казэнергокабель»</div></div>
+        </div>
+        <p class="text-slate-400 text-sm leading-relaxed mb-2">Поставки кабельно-проводниковой и электросветотехнической продукции в Актау и Мангистауской области.</p>
+        <p class="text-slate-600 text-xs">«Актауэнергокабель» ЖШС — «Казэнергокабель» АҚ Ақтау қаласындағы филиалы</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-xs uppercase tracking-widest">Разделы</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#about"    class="text-slate-400 hover:text-white transition-colors">О компании</a></li>
+          <li><a href="#catalog"  class="text-slate-400 hover:text-white transition-colors">Каталог продукции</a></li>
+          <li><a href="#gallery"  class="text-slate-400 hover:text-white transition-colors">Фото продукции</a></li>
+          <li><a href="#certs"    class="text-slate-400 hover:text-white transition-colors">Сертификаты</a></li>
+          <li><a href="#price"    class="text-slate-400 hover:text-white transition-colors">Прайс-листы</a></li>
+          <li><a href="#contacts" class="text-slate-400 hover:text-white transition-colors">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-xs uppercase tracking-widest">Контакты</h4>
+        <ul class="space-y-1.5 text-sm">
+          <li><a href="tel:609334" class="text-slate-400 hover:text-white transition-colors">📞 60-93-34</a></li>
+          <li><a href="tel:609335" class="text-slate-400 hover:text-white transition-colors">📞 60-93-35</a></li>
+          <li><a href="tel:609336" class="text-slate-400 hover:text-white transition-colors">📞 60-93-36</a></li>
+          <li><a href="mailto:aktaukabel.13@mail.ru" class="text-slate-400 hover:text-white transition-colors break-all">✉ aktaukabel.13@mail.ru</a></li>
+          <li><a href="mailto:altynai_energy@mail.ru" class="text-slate-400 hover:text-white transition-colors break-all">✉ altynai_energy@mail.ru</a></li>
+          <li><a href="http://aktaukabel.kz" class="text-blue-400 hover:text-blue-300 transition-colors">🌐 aktaukabel.kz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-slate-500 text-sm text-center sm:text-left">© 2025 ТОО «АктауЭнергоКабель». Все права защищены.</p>
+      <p class="text-slate-600 text-xs">г. Актау, Казахстан · aktaukabel.kz</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Float call -->
+<a href="tel:609334" class="fixed bottom-5 right-5 z-50 w-[52px] h-[52px] bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" title="Позвонить">
+  <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+</a>
+
+<script>
+const mbtn=document.getElementById('mbtn'),mmenu=document.getElementById('mmenu'),mi=document.getElementById('mi'),mx=document.getElementById('mx');
+mbtn.addEventListener('click',()=>{mmenu.classList.toggle('hidden');mi.classList.toggle('hidden');mx.classList.toggle('hidden');});
+document.querySelectorAll('.ml').forEach(l=>l.addEventListener('click',()=>{mmenu.classList.add('hidden');mi.classList.remove('hidden');mx.classList.add('hidden');}));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on');}),{threshold:.07});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+function doSubmit(e){e.preventDefault();document.getElementById('cform').classList.add('hidden');document.getElementById('fsuccess').classList.remove('hidden');}
+</script>
+</body>
+</html>
